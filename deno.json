@@ -1,8 +1,1 @@
-{
-  "lint": {
-    "rules": {
-      "tags": ["recommended"]
-    },
-    "exclude": ["*.html", "assets/"]
-  }
-}
+{ "lint": { "exclude": ["assets/", "*.html"] } }
