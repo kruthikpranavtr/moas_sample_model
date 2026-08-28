@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - Settings</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo">
+    </div>
+        <nav class="sidebar-nav">
+      <ul>
+        <li><a href="home.html"><i class="fa-solid fa-border-all"></i> Dashboard</a></li>
+        <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
+        <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
+        <li><a href="job-alerts.html"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
+        <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
+        <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
+        <li><a href="resume.html"><i class="fa-solid fa-file-pdf"></i> Resume / CV</a></li>
+        <li style="margin-top: 2rem;"><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        <li><a href="#" class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="topbar-search">
+        <i class="fa-solid fa-search"></i>
+        <input type="text" placeholder="Search jobs, companies...">
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
+        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
+          Hi, <span class="userNameDisplay">User</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard-content">
+      <div class="welcome-header" style="display:flex; align-items:center; gap:1.5rem; margin-bottom:2rem;">
+        <div style="width: 50px; height: 50px; background: #e6f4f5; border-radius: 8px; display:flex; align-items:center; justify-content:center; color:var(--primary-color); font-size:1.5rem;">
+          <i class="fa-solid fa-gear"></i>
+        </div>
+        <div>
+           <h1>Settings</h1>
+           <p style="color:var(--text-muted); margin-top:0.2rem;">Manage your account settings and preferences.</p>
+        </div>
+      </div>
+
+      <div class="settings-layout">
+         <!-- Settings Menu -->
+         <div class="settings-menu">
+            <a href="#" class="active"><i class="fa-regular fa-user" style="width:25px;"></i> Account Settings</a>
+            <a href="#"><i class="fa-solid fa-shield-halved" style="width:25px;"></i> Security & Password</a>
+            <a href="#"><i class="fa-regular fa-envelope" style="width:25px;"></i> Email Notifications</a>
+            <a href="#"><i class="fa-regular fa-bell" style="width:25px;"></i> Job Alerts</a>
+            <a href="#"><i class="fa-solid fa-shield-check" style="width:25px;"></i> Privacy Settings</a>
+         </div>
+
+         <!-- Settings Content -->
+         <div class="settings-content">
+            <div id="settingsAlert" class="alert"></div>
+
+            <div class="card">
+               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+                 <div>
+                   <h3 style="color:var(--secondary-color);">Account Settings</h3>
+                   <p style="color:var(--text-muted); font-size:0.9rem; margin-top:0.3rem;">Update your personal information and account details.</p>
+                 </div>
+                 <button class="btn-primary" style="width:auto; padding:0.5rem 1rem; background:transparent; border:1px solid var(--border-color); color:var(--text-dark);"><i class="fa-solid fa-pen"></i> Edit Profile</button>
+               </div>
+               
+               <form id="settingsForm">
+                 <div class="settings-form-row">
+                    <div class="form-group">
+                       <label>Full Name</label>
+                       <div class="input-icon-wrapper">
+                         <i class="fa-regular fa-user" style="color:var(--text-muted);"></i>
+                         <input type="text" class="form-control" value="Arun Kumar" required>
+                       </div>
+                    </div>
+                    <div class="form-group">
+                       <label>Email Address</label>
+                       <div class="input-icon-wrapper">
+                         <i class="fa-regular fa-envelope" style="color:var(--text-muted);"></i>
+                         <input type="email" class="form-control" value="arun.kumar@email.com" required>
+                       </div>
+                    </div>
+                 </div>
+
+                 <div class="settings-form-row">
+                    <div class="form-group">
+                       <label>Phone Number</label>
+                       <div class="input-icon-wrapper">
+                         <i class="fa-solid fa-phone" style="color:var(--text-muted);"></i>
+                         <input type="text" class="form-control" value="+91 98765 43210" required>
+                       </div>
+                    </div>
+                    <div class="form-group">
+                       <label>Location</label>
+                       <div class="input-icon-wrapper">
+                         <i class="fa-solid fa-location-dot" style="color:var(--text-muted);"></i>
+                         <input type="text" class="form-control" value="Bangalore, Karnataka, India" required>
+                       </div>
+                    </div>
+                 </div>
+
+                 <div class="form-group">
+                    <label>Current Role</label>
+                    <div class="input-icon-wrapper">
+                      <i class="fa-solid fa-briefcase" style="color:var(--text-muted);"></i>
+                      <input type="text" class="form-control" value="Software Developer" required>
+                    </div>
+                 </div>
+
+                 <div class="form-group">
+                    <label>About Me</label>
+                    <textarea class="form-control" style="padding-left:1rem; height:80px; resize:vertical;">Passionate software developer with experience in building scalable web applications.</textarea>
+                 </div>
+
+                 <button type="submit" class="btn-primary" style="width:auto; padding:0.8rem 2rem;">Save Changes</button>
+               </form>
+            </div>
+         </div>
+
+         <!-- Right Side Widgets -->
+         <div style="width:280px; display:flex; flex-direction:column; gap:1.5rem;">
+            <div class="card" style="text-align:center;">
+               <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:1.5rem; text-align:left;">Account Security</h3>
+               <div style="width:80px; height:80px; background:#e6f4ea; border-radius:50%; margin:0 auto 1rem; display:flex; align-items:center; justify-content:center; color:var(--success); font-size:2.5rem;">
+                 <i class="fa-solid fa-shield-check"></i>
+               </div>
+               <h4 style="color:var(--success); margin-bottom:0.5rem;">Your account is secure</h4>
+               <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1.5rem;">Last login: Today, 10:30 AM<br>Windows • Chrome • India</p>
+               <button class="btn-primary" style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color);">Change Password</button>
+            </div>
+         </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

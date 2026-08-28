@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - Register</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="auth-container">
+    <!-- Left Panel -->
+    <div class="auth-left">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo" class="auth-logo" style="max-width: 250px;">
+      <div class="auth-hero-text">
+        Create Your Account<br>
+        and take the first step<br>
+        towards your <span>dream career.</span>
+      </div>
+      <div class="auth-illustration">
+        <!-- Placeholder -->
+      </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="auth-right">
+      <div class="auth-card" style="padding: 2rem; max-width: 550px;">
+        <div class="auth-card-header">
+          <h2><i class="fa-regular fa-user" style="color: var(--primary-color);"></i> Create Your Account</h2>
+          <p>Join MOAS and start your journey today!</p>
+        </div>
+
+        <div id="registerAlert" class="alert alert-danger"></div>
+
+        <form id="registerForm">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <div class="input-icon-wrapper">
+              <i class="fa-regular fa-user"></i>
+              <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <div class="input-icon-wrapper">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="regEmail" class="form-control" placeholder="Enter your email address" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <div class="input-icon-wrapper">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required pattern="[0-9]{10}">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="aadhar">Aadhar Number</label>
+            <div class="input-icon-wrapper">
+              <i class="fa-regular fa-id-card"></i>
+              <input type="text" id="aadhar" class="form-control" placeholder="Enter your 12-digit Aadhar number" required pattern="[0-9]{12}">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <div class="input-icon-wrapper">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="regPassword" class="form-control" placeholder="Create a password" required>
+              <i class="fa-regular fa-eye password-toggle" onclick="toggleVisibility('regPassword', this)"></i>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <div class="input-icon-wrapper">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="confirmPassword" class="form-control" placeholder="Confirm your password" required>
+              <i class="fa-regular fa-eye password-toggle" onclick="toggleVisibility('confirmPassword', this)"></i>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox" id="terms" required> I agree to the <a href="#" style="color: var(--primary-color);">Terms of Service</a> and <a href="#" style="color: var(--primary-color);">Privacy Policy</a>
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            <i class="fa-solid fa-user-plus"></i> Create Account
+          </button>
+        </form>
+
+        <div class="divider">OR</div>
+
+        <button class="btn-social">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google">
+          Sign up with Google
+        </button>
+
+        <div class="auth-footer">
+          Already have an account? <a href="index.html">Login</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

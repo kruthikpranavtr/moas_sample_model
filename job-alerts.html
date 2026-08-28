@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - Job Alerts</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo">
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="home.html"><i class="fa-solid fa-border-all"></i> Dashboard</a></li>
+        <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
+        <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
+        <li><a href="job-alerts.html" class="active"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
+        <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
+        <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
+        <li><a href="resume.html"><i class="fa-solid fa-file-pdf"></i> Resume / CV</a></li>
+        <li style="margin-top: 2rem;"><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        <li><a href="#" class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="topbar">
+      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="text" placeholder="Search jobs, companies..."></div>
+      <div class="topbar-right">
+        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
+        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
+          Hi, <span class="userNameDisplay">User</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-content">
+      <div class="welcome-header" style="display:flex; justify-content:space-between; align-items:center;">
+         <div style="display:flex; gap:1rem; align-items:center;">
+            <div style="width:50px; height:50px; background:#e6f4ea; color:var(--success); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.5rem;">
+               <i class="fa-regular fa-bell"></i>
+            </div>
+            <div>
+               <h1 style="margin-bottom:0;">Job Alerts</h1>
+               <p style="color:var(--text-muted); margin-top:0.3rem;">Stay updated with the latest job opportunities matching your preferences.</p>
+            </div>
+         </div>
+         <button class="btn-primary" style="width:auto;" id="createAlertBtn"><i class="fa-solid fa-plus"></i> Create New Alert</button>
+      </div>
+
+      <div class="stats-grid" style="grid-template-columns: repeat(4, 1fr);">
+         <div class="stat-card" style="padding: 1.5rem;">
+           <div class="stat-icon applications" style="background:#e6f4ea; color:var(--success);"><i class="fa-regular fa-bell"></i></div>
+           <div class="stat-details">
+             <h3>3</h3>
+             <p>Active Alerts</p>
+           </div>
+         </div>
+         <div class="stat-card" style="padding: 1.5rem;">
+           <div class="stat-icon applications" style="background:#eef2ff; color:#4f46e5;"><i class="fa-regular fa-envelope"></i></div>
+           <div class="stat-details">
+             <h3>28</h3>
+             <p>New Jobs</p>
+           </div>
+         </div>
+         <div class="stat-card" style="padding: 1.5rem;">
+           <div class="stat-icon applications" style="background:#fdf2f8; color:#db2777;"><i class="fa-regular fa-eye"></i></div>
+           <div class="stat-details">
+             <h3>156</h3>
+             <p>Total Jobs</p>
+           </div>
+         </div>
+         <div class="stat-card" style="padding: 1.5rem;">
+           <div class="stat-icon applications" style="background:#fffbeb; color:#d97706;"><i class="fa-regular fa-circle-check"></i></div>
+           <div class="stat-details">
+             <h3>0</h3>
+             <p>Paused Alerts</p>
+           </div>
+         </div>
+      </div>
+
+      <div class="find-jobs-layout">
+        <div class="find-jobs-main">
+          <div class="tabs-header">
+             <button class="tab-btn active">Active Alerts (3)</button>
+             <button class="tab-btn">Paused Alerts (0)</button>
+             <button class="tab-btn">Expired Alerts (0)</button>
+          </div>
+          <div id="alertStatus" class="alert"></div>
+          <div id="alertsList">
+             <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <div class="find-jobs-sidebar">
+           <div class="filters-card">
+              <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:1rem;"><i class="fa-regular fa-lightbulb" style="color:#d97706;"></i> Alert Tips</h3>
+              <div style="display:flex; gap:1rem; margin-bottom:1.5rem;">
+                 <div style="color:var(--primary-color); font-size:1.2rem;"><i class="fa-regular fa-envelope"></i></div>
+                 <div>
+                    <h5 style="color:var(--secondary-color); margin-bottom:0.3rem;">Never miss an opportunity</h5>
+                    <p style="color:var(--text-muted); font-size:0.8rem;">Get email notifications for new jobs matching your preferences.</p>
+                 </div>
+              </div>
+              <div style="display:flex; gap:1rem; margin-bottom:1.5rem;">
+                 <div style="color:var(--primary-color); font-size:1.2rem;"><i class="fa-solid fa-sliders"></i></div>
+                 <div>
+                    <h5 style="color:var(--secondary-color); margin-bottom:0.3rem;">Be specific</h5>
+                    <p style="color:var(--text-muted); font-size:0.8rem;">Create focused alerts to get more relevant job recommendations.</p>
+                 </div>
+              </div>
+           </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

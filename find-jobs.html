@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - Find Jobs</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo">
+    </div>
+        <nav class="sidebar-nav">
+      <ul>
+        <li><a href="home.html"><i class="fa-solid fa-border-all"></i> Dashboard</a></li>
+        <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
+        <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
+        <li><a href="job-alerts.html"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
+        <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
+        <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
+        <li><a href="resume.html"><i class="fa-solid fa-file-pdf"></i> Resume / CV</a></li>
+        <li style="margin-top: 2rem;"><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        <li><a href="#" class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="topbar-search">
+        <i class="fa-solid fa-search"></i>
+        <input type="text" placeholder="Search jobs, companies...">
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
+        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
+          Hi, <span class="userNameDisplay">User</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard-content">
+      <div class="welcome-header">
+        <h1>Find Jobs</h1>
+        <p style="color:var(--text-muted); margin-top:0.5rem;">Discover the right opportunity and take the next step in your career.</p>
+      </div>
+
+      <!-- Search Section -->
+      <div class="card" style="padding: 1rem;">
+        <form id="searchJobsForm" style="display: flex; gap: 1rem; align-items: center;">
+          <div class="form-group" style="margin-bottom:0; flex:2;">
+             <div class="input-icon-wrapper">
+               <i class="fa-solid fa-search"></i>
+               <input type="text" class="form-control" placeholder="Job title, keywords or company">
+             </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0; flex:1;">
+             <select class="form-control" style="padding-left:1rem;">
+               <option>All Job Categories</option>
+               <option>Software</option>
+               <option>Marketing</option>
+               <option>Design</option>
+             </select>
+          </div>
+          <div class="form-group" style="margin-bottom:0; flex:1;">
+             <div class="input-icon-wrapper">
+               <i class="fa-solid fa-location-dot"></i>
+               <input type="text" class="form-control" placeholder="All Locations">
+             </div>
+          </div>
+          <button type="submit" class="btn-primary" style="width: auto; padding: 0.8rem 2rem;">Search Jobs</button>
+        </form>
+      </div>
+
+      <div class="find-jobs-layout">
+        <!-- Main Job List -->
+        <div class="find-jobs-main">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <div style="color:var(--text-muted); font-weight:500;">Jobs found based on your preferences</div>
+            <div>
+               <span style="color:var(--text-muted); font-size:0.9rem;">Sort by:</span>
+               <select style="padding:0.3rem; border-radius:5px; border:1px solid var(--border-color); outline:none;">
+                 <option>Most Recent</option>
+                 <option>Salary High to Low</option>
+               </select>
+            </div>
+          </div>
+
+          <div id="jobsList">
+             <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- Filters Sidebar -->
+        <div class="find-jobs-sidebar">
+           <div class="filters-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 1.5rem;">
+                 <h3 style="color:var(--secondary-color);">Filters</h3>
+                 <a href="#" style="color:var(--primary-color); font-size:0.9rem; text-decoration:none;">Clear All</a>
+              </div>
+
+              <div class="filter-section">
+                <h4>Job Type</h4>
+                <label class="checkbox-label"><input type="checkbox" checked> All Job Types</label>
+                <label class="checkbox-label"><input type="checkbox"> Full Time</label>
+                <label class="checkbox-label"><input type="checkbox"> Part Time</label>
+                <label class="checkbox-label"><input type="checkbox"> Contract</label>
+                <label class="checkbox-label"><input type="checkbox"> Internship</label>
+              </div>
+
+              <div class="filter-section">
+                <h4>Experience Level</h4>
+                <select class="form-control" style="padding-left:1rem;">
+                  <option>All Experience Levels</option>
+                  <option>0-2 Years</option>
+                  <option>2-5 Years</option>
+                  <option>5+ Years</option>
+                </select>
+              </div>
+
+              <div class="filter-section">
+                <h4>Salary Range</h4>
+                <select class="form-control" style="padding-left:1rem;">
+                  <option>All Salary Ranges</option>
+                  <option>₹0 - ₹10 LPA</option>
+                  <option>₹10 - ₹20 LPA</option>
+                  <option>₹20+ LPA</option>
+                </select>
+              </div>
+
+              <button class="btn-primary btn-secondary" style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color);">Apply Filters</button>
+           </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Job Details Modal -->
+  <div class="modal-overlay" id="jobModal">
+     <div class="modal-content">
+        <i class="fa-solid fa-xmark modal-close"></i>
+        <h2 id="modalJobTitle" style="color:var(--secondary-color); margin-bottom:0.5rem;">Job Title</h2>
+        <h4 id="modalCompanyName" style="color:var(--text-muted); margin-bottom:1rem;">Company Name</h4>
+        
+        <div style="display:flex; gap:1.5rem; margin-bottom: 2rem; border-bottom:1px solid var(--border-color); padding-bottom:1rem;">
+           <div><i class="fa-solid fa-location-dot" style="color:var(--primary-color);"></i> <span id="modalJobLocation">Location</span></div>
+           <div><i class="fa-solid fa-money-bill" style="color:var(--primary-color);"></i> <span id="modalJobSalary">Salary</span></div>
+           <div><i class="fa-solid fa-briefcase" style="color:var(--primary-color);"></i> <span id="modalJobExp">Exp</span></div>
+        </div>
+
+        <h4 style="color:var(--secondary-color); margin-bottom:0.5rem;">Job Description</h4>
+        <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.6; margin-bottom:1.5rem;">
+          We are looking for an experienced professional to join our team. You will be responsible for developing high-quality solutions, collaborating with cross-functional teams, and ensuring the delivery of robust applications.
+        </p>
+
+        <h4 style="color:var(--secondary-color); margin-bottom:0.5rem;">Requirements</h4>
+        <ul style="color:var(--text-muted); font-size:0.95rem; line-height:1.6; padding-left:1.5rem; margin-bottom:2rem;">
+          <li>Proven experience in the relevant field.</li>
+          <li>Strong problem-solving skills and attention to detail.</li>
+          <li>Ability to work in a fast-paced environment.</li>
+          <li>Excellent communication and teamwork skills.</li>
+        </ul>
+
+        <div style="display:flex; gap:1rem;">
+           <button class="btn-primary apply-job-btn" style="width:auto; padding:0.8rem 2rem;">Apply Now</button>
+           <button class="btn-primary" style="width:auto; padding:0.8rem 2rem; background:transparent; border:1px solid var(--border-color); color:var(--text-dark);">Save Job</button>
+        </div>
+     </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

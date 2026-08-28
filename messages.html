@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - Messages</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo">
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="home.html"><i class="fa-solid fa-border-all"></i> Dashboard</a></li>
+        <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
+        <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
+        <li><a href="job-alerts.html"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
+        <li><a href="messages.html" class="active"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
+        <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
+        <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
+        <li><a href="resume.html"><i class="fa-solid fa-file-pdf"></i> Resume / CV</a></li>
+        <li style="margin-top: 2rem;"><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        <li><a href="#" class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="topbar">
+      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="text" placeholder="Search jobs, companies..."></div>
+      <div class="topbar-right">
+        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
+        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
+          Hi, <span class="userNameDisplay">User</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-content" style="padding-bottom:0; height: calc(100vh - 75px); overflow: hidden; display: flex; flex-direction: column;">
+      <div class="welcome-header" style="display:flex; justify-content:space-between; align-items:center;">
+         <div>
+            <h1>Messages</h1>
+            <p style="color:var(--text-muted); margin-top:0.5rem;">Communicate with recruiters and manage your conversations.</p>
+         </div>
+         <div style="display:flex; gap:1rem;">
+            <div class="input-icon-wrapper">
+               <i class="fa-solid fa-search"></i>
+               <input type="text" class="form-control" placeholder="Search messages...">
+            </div>
+            <button class="btn-primary" style="width:auto;"><i class="fa-solid fa-pen-to-square"></i> New Message</button>
+         </div>
+      </div>
+
+      <div class="messaging-layout">
+         <!-- Left Col (List) -->
+         <div class="messages-list-col">
+            <div style="display:flex; justify-content:space-around; border-bottom:1px solid var(--border-color); padding:1rem 0;">
+               <span style="color:var(--primary-color); font-weight:600; border-bottom:2px solid var(--primary-color); padding-bottom:1rem; margin-bottom:-1rem;">All</span>
+               <span style="color:var(--text-muted); font-weight:500;">Unread <span style="background:var(--secondary-color); color:white; border-radius:50%; padding:2px 6px; font-size:0.75rem;">2</span></span>
+               <span style="color:var(--text-muted); font-weight:500;">Groups</span>
+            </div>
+            <div style="overflow-y:auto; flex:1;">
+               <!-- Message Item -->
+               <div class="msg-item active">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" style="width:40px; height:40px; object-fit:contain;" alt="G">
+                  <div style="flex:1;">
+                     <div style="display:flex; justify-content:space-between;">
+                        <span style="font-weight:600; color:var(--secondary-color);">Google</span>
+                        <span style="font-size:0.75rem; color:var(--text-muted);">10:30 AM</span>
+                     </div>
+                     <div style="font-size:0.85rem; color:var(--text-muted); font-weight:500;">Software Engineer</div>
+                     <div style="display:flex; justify-content:space-between; margin-top:0.3rem;">
+                        <span style="font-size:0.85rem; color:var(--text-dark); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:180px;">Hi Arun, thank you for applying...</span>
+                        <span style="background:var(--primary-color); color:white; border-radius:50%; width:18px; height:18px; display:flex; align-items:center; justify-content:center; font-size:0.7rem;">1</span>
+                     </div>
+                  </div>
+               </div>
+               <!-- Message Item -->
+               <div class="msg-item">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" style="width:40px; height:40px; object-fit:contain;" alt="A">
+                  <div style="flex:1;">
+                     <div style="display:flex; justify-content:space-between;">
+                        <span style="font-weight:600; color:var(--secondary-color);">Amazon</span>
+                        <span style="font-size:0.75rem; color:var(--text-muted);">Yesterday</span>
+                     </div>
+                     <div style="font-size:0.85rem; color:var(--text-muted); font-weight:500;">Frontend Developer</div>
+                     <div style="display:flex; justify-content:space-between; margin-top:0.3rem;">
+                        <span style="font-size:0.85rem; color:var(--text-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:180px;">We'd like to schedule a quick call...</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <!-- Mid Col (Chat Window) -->
+         <div class="chat-window-col">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:1.5rem; border-bottom:1px solid var(--border-color);">
+               <div style="display:flex; gap:1rem; align-items:center;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" style="width:40px; height:40px; object-fit:contain;" alt="G">
+                  <div>
+                     <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:0.2rem;">Google <i class="fa-solid fa-circle-check" style="color:var(--success); font-size:0.8rem;"></i></h3>
+                     <p style="color:var(--text-muted); font-size:0.85rem; margin:0;">Software Engineer</p>
+                  </div>
+               </div>
+               <div>
+                  <button class="btn-primary" style="background:transparent; border:1px solid var(--border-color); color:var(--secondary-color); padding:0.5rem 1rem; width:auto; font-size:0.9rem;">View Job</button>
+                  <i class="fa-solid fa-ellipsis-vertical" style="margin-left:1rem; color:var(--text-muted); cursor:pointer;"></i>
+               </div>
+            </div>
+
+            <div style="flex:1; padding:1.5rem; overflow-y:auto; background:#fcfcfc;">
+               <div style="text-align:center; color:var(--text-muted); font-size:0.8rem; margin-bottom:1.5rem;">Today</div>
+               
+               <div style="display:flex; gap:1rem; margin-bottom:1rem;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" style="width:30px; height:30px; object-fit:contain; border-radius:50%;">
+                  <div>
+                     <div class="chat-bubble received">
+                        Hi Arun,<br><br>Thank you for applying for the Software Engineer position at Google. We reviewed your profile and would like to take the next step.<br><br>Are you available for a quick screening call this week?
+                     </div>
+                     <div style="font-size:0.75rem; color:var(--text-muted); margin-top:-0.5rem;">10:30 AM</div>
+                  </div>
+               </div>
+
+               <div style="display:flex; flex-direction:column; align-items:flex-end; margin-bottom:1rem;">
+                  <div class="chat-bubble sent">
+                     Hi,<br><br>Thank you for the update! I'm happy to move forward. I am available on Wednesday or Thursday after 4 PM.
+                  </div>
+                  <div style="font-size:0.75rem; color:var(--text-muted); margin-top:-0.5rem;">10:32 AM <i class="fa-solid fa-check-double" style="color:var(--primary-color);"></i></div>
+               </div>
+
+               <div style="display:flex; gap:1rem; margin-bottom:1rem;">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" style="width:30px; height:30px; object-fit:contain; border-radius:50%;">
+                  <div>
+                     <div class="chat-bubble received">Great! How about Thursday at 4:30 PM?</div>
+                     <div style="font-size:0.75rem; color:var(--text-muted); margin-top:-0.5rem;">10:35 AM</div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="chat-input-area">
+               <i class="fa-solid fa-paperclip" style="color:var(--text-muted); font-size:1.2rem; cursor:pointer;"></i>
+               <input type="text" placeholder="Type a message...">
+               <i class="fa-regular fa-face-smile" style="color:var(--text-muted); font-size:1.2rem; cursor:pointer; margin-left:-2.5rem; position:relative; z-index:2;"></i>
+               <button style="background:var(--primary-color); border:none; width:40px; height:40px; border-radius:50%; color:white; cursor:pointer;"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+         </div>
+
+         <!-- Right Col (Context Panel) -->
+         <div class="context-panel-col">
+            <div class="card" style="text-align:center; padding:2rem 1.5rem;">
+               <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" style="width:60px; height:60px; margin:0 auto 1rem;">
+               <h3 style="color:var(--secondary-color); font-size:1.2rem;">Google <i class="fa-solid fa-circle-check" style="color:var(--success); font-size:0.8rem;"></i></h3>
+               <p style="color:var(--text-muted); font-size:0.9rem; margin:0.3rem 0 1.5rem;">Software Engineer<br><i class="fa-solid fa-location-dot"></i> Bangalore, India</p>
+               <button class="btn-primary" style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color);">View Company Profile</button>
+               
+               <hr style="border:0; border-top:1px solid var(--border-color); margin:1.5rem 0;">
+               
+               <h4 style="text-align:left; color:var(--secondary-color); margin-bottom:1rem;">About this Job</h4>
+               <div style="text-align:left; font-size:0.85rem; color:var(--text-muted); display:flex; flex-direction:column; gap:0.8rem;">
+                  <div style="display:flex; justify-content:space-between;"><span><i class="fa-regular fa-id-badge" style="width:20px;"></i> Job ID</span> <span style="color:var(--text-dark); font-weight:500;">GGL/SE/2024</span></div>
+                  <div style="display:flex; justify-content:space-between;"><span><i class="fa-solid fa-briefcase" style="width:20px;"></i> Experience</span> <span style="color:var(--text-dark); font-weight:500;">0 - 3 Years</span></div>
+                  <div style="display:flex; justify-content:space-between;"><span><i class="fa-solid fa-money-bill" style="width:20px;"></i> Salary</span> <span style="color:var(--text-dark); font-weight:500;">₹12 - 18 LPA</span></div>
+                  <div style="display:flex; justify-content:space-between;"><span><i class="fa-regular fa-clock" style="width:20px;"></i> Job Type</span> <span style="color:var(--text-dark); font-weight:500;">Full Time</span></div>
+               </div>
+               <button class="btn-primary" style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color); margin-top:1.5rem;">View Job Details</button>
+            </div>
+         </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

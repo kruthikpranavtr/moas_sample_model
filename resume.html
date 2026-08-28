@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - Resume / CV</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo">
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="home.html"><i class="fa-solid fa-border-all"></i> Dashboard</a></li>
+        <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
+        <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
+        <li><a href="job-alerts.html"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
+        <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
+        <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
+        <li><a href="resume.html" class="active"><i class="fa-solid fa-file-pdf"></i> Resume / CV</a></li>
+        <li style="margin-top: 2rem;"><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        <li><a href="#" class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="topbar">
+      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="text" placeholder="Search jobs, companies..."></div>
+      <div class="topbar-right">
+        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
+        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
+          Hi, <span class="userNameDisplay">User</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-content">
+      <div class="welcome-header" style="display:flex; justify-content:space-between; align-items:center;">
+         <div style="display:flex; gap:1rem; align-items:center;">
+            <div style="width:50px; height:50px; background:#e6f4ea; color:var(--success); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.5rem;">
+               <i class="fa-solid fa-file-invoice"></i>
+            </div>
+            <div>
+               <h1 style="margin-bottom:0;">Resume / CV</h1>
+               <p style="color:var(--text-muted); margin-top:0.3rem;">Manage your resumes and enhance your profile for better opportunities.</p>
+            </div>
+         </div>
+         <button class="btn-primary" style="width:auto;"><i class="fa-solid fa-plus"></i> Create New Resume</button>
+      </div>
+
+      <div class="find-jobs-layout">
+        <!-- Main Form -->
+        <div class="find-jobs-main" style="display:flex; flex-direction:column; gap:1.5rem;">
+           <div class="card" style="display:flex; justify-content:space-between; align-items:center;">
+              <div>
+                 <h4 style="color:var(--secondary-color); margin-bottom:1rem;">Your Latest Resume</h4>
+                 <div style="display:flex; gap:1rem; align-items:center;">
+                    <div style="background:#eef2ff; color:#4f46e5; padding:1rem; border-radius:12px; font-size:1.5rem;"><i class="fa-solid fa-file-word"></i></div>
+                    <div>
+                       <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:0.3rem;"><span class="userNameDisplay">Arun Kumar</span> - Software Developer <span class="job-badge" style="background:#e6f4ea; color:var(--success); margin-left:0.5rem; font-size:0.7rem;">Primary</span></h3>
+                       <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:0.8rem;">Last updated: 20 May 2024, 10:30 AM • Size: 245 KB</p>
+                       <div style="display:flex; gap:1rem;">
+                          <button class="btn-primary" style="padding:0.4rem 1rem; width:auto; background:transparent; border:1px solid var(--border-color); color:var(--text-dark); font-size:0.85rem;"><i class="fa-regular fa-eye"></i> View Resume</button>
+                          <button class="btn-primary" style="padding:0.4rem 1rem; width:auto; background:transparent; border:1px solid var(--border-color); color:var(--text-dark); font-size:0.85rem;"><i class="fa-solid fa-download"></i> Download</button>
+                       </div>
+                    </div>
+                 </div>
+              </div>
+              <div style="text-align:center; border-left:1px solid var(--border-color); padding-left:2rem;">
+                 <h4 style="color:var(--secondary-color); margin-bottom:0.5rem;">Resume Score</h4>
+                 <div style="width:80px; height:80px; border-radius:50%; border:6px solid var(--primary-color); display:flex; flex-direction:column; align-items:center; justify-content:center; margin:0 auto 1rem;">
+                    <span style="font-size:1.2rem; font-weight:700; color:var(--secondary-color);">85%</span>
+                    <span style="font-size:0.7rem; color:var(--primary-color); font-weight:600;">Excellent</span>
+                 </div>
+                 <button class="btn-primary" style="padding:0.4rem 1rem; width:auto; background:transparent; border:1px solid var(--primary-color); color:var(--primary-color); font-size:0.85rem;">Improve Resume</button>
+              </div>
+           </div>
+
+           <div class="card">
+              <h3 style="color:var(--secondary-color); margin-bottom:1.5rem; font-size:1.1rem;">All Resumes (2)</h3>
+              <div id="resumesList">
+                 <!-- Populated via JS -->
+              </div>
+              
+              <div style="margin-top:2rem; padding:2rem; border:2px dashed var(--border-color); border-radius:12px; text-align:center; background:#f8fafc;">
+                 <i class="fa-solid fa-cloud-arrow-up" style="font-size:2.5rem; color:var(--primary-color); margin-bottom:1rem;"></i>
+                 <h4 style="color:var(--secondary-color); margin-bottom:0.5rem;">Upload New Resume</h4>
+                 <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1rem;">Drag and drop your file here or <span style="color:var(--primary-color); font-weight:500; cursor:pointer;">browse</span></p>
+                 <p style="color:var(--text-muted); font-size:0.8rem;">Supported formats: PDF, DOC, DOCX<br>Maximum file size: 5MB</p>
+              </div>
+           </div>
+
+           <div class="card">
+              <h3 style="color:var(--secondary-color); margin-bottom:1.5rem; font-size:1.1rem;">Resume Optimization Tips</h3>
+              <div style="display:flex; gap:1.5rem;">
+                 <div style="flex:1; background:#f0f5fa; padding:1.5rem; border-radius:8px;">
+                    <i class="fa-solid fa-briefcase" style="color:var(--primary-color); font-size:1.2rem; margin-bottom:1rem;"></i>
+                    <h5 style="color:var(--secondary-color); margin-bottom:0.5rem;">Add Work Experience</h5>
+                    <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1rem;">Add more details about your work experience to increase your chances.</p>
+                    <a href="#" style="color:var(--primary-color); font-weight:500; font-size:0.9rem; text-decoration:none;">Update Now &rarr;</a>
+                 </div>
+                 <div style="flex:1; background:#fffbeb; padding:1.5rem; border-radius:8px;">
+                    <i class="fa-solid fa-wand-magic-sparkles" style="color:#d97706; font-size:1.2rem; margin-bottom:1rem;"></i>
+                    <h5 style="color:var(--secondary-color); margin-bottom:0.5rem;">Add Skills</h5>
+                    <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1rem;">Add relevant skills to match your profile with job descriptions.</p>
+                    <a href="#" style="color:var(--primary-color); font-weight:500; font-size:0.9rem; text-decoration:none;">Update Now &rarr;</a>
+                 </div>
+              </div>
+           </div>
+        </div>
+
+        <!-- Right Col -->
+        <div class="find-jobs-sidebar">
+           <div class="card">
+              <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:1rem;">Profile Strength</h3>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+                 <div style="width:60px; height:60px; border-radius:50%; border:4px solid var(--primary-color); display:flex; flex-direction:column; align-items:center; justify-content:center;">
+                    <span style="font-size:1rem; font-weight:700; color:var(--secondary-color);">75%</span>
+                 </div>
+                 <p style="color:var(--text-muted); font-size:0.85rem; flex:1; margin-left:1rem;">Complete the following to boost your profile strength.</p>
+              </div>
+              <div style="display:flex; flex-direction:column; gap:0.8rem; font-size:0.85rem; color:var(--text-muted);">
+                 <span style="color:var(--success);"><i class="fa-solid fa-circle-check"></i> Upload Resume</span>
+                 <span style="color:var(--success);"><i class="fa-solid fa-circle-check"></i> Add Work Experience</span>
+                 <span style="color:var(--success);"><i class="fa-solid fa-circle-check"></i> Add Skills</span>
+                 <span><i class="fa-regular fa-circle"></i> Add Education</span>
+                 <span><i class="fa-regular fa-circle"></i> Add Certifications</span>
+              </div>
+              <button class="btn-primary" style="background:transparent; border:1px solid var(--border-color); color:var(--primary-color); margin-top:1.5rem;">Improve Profile &rarr;</button>
+           </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

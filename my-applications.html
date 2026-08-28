@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOAS - My Applications</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="assets/images/moas-logo.jpg" alt="MOAS Logo">
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="home.html"><i class="fa-solid fa-border-all"></i> Dashboard</a></li>
+        <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
+        <li><a href="my-applications.html" class="active"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
+        <li><a href="job-alerts.html"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
+        <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
+        <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
+        <li><a href="resume.html"><i class="fa-solid fa-file-pdf"></i> Resume / CV</a></li>
+        <li style="margin-top: 2rem;"><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        <li><a href="#" class="logout-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="topbar">
+      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="text" placeholder="Search jobs, companies..."></div>
+      <div class="topbar-right">
+        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
+        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
+          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
+          Hi, <span class="userNameDisplay">User</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-content">
+      <div class="welcome-header">
+        <h1>My Applications</h1>
+        <p style="color:var(--text-muted); margin-top:0.5rem;">Track and manage all the jobs you've applied for.</p>
+      </div>
+
+      <div class="tabs-header">
+         <button class="tab-btn active">All Applications (3)</button>
+         <button class="tab-btn">Applied (1)</button>
+         <button class="tab-btn">Under Review (1)</button>
+         <button class="tab-btn">Shortlisted (1)</button>
+         <button class="tab-btn">Interview Scheduled (0)</button>
+         <button class="tab-btn">Rejected (0)</button>
+      </div>
+
+      <div class="find-jobs-layout">
+        <div class="find-jobs-main">
+          
+          <div class="card" style="padding:1rem; display:flex; gap:1rem;">
+             <div class="input-icon-wrapper" style="flex:2;">
+               <i class="fa-solid fa-search"></i>
+               <input type="text" class="form-control" placeholder="Search by job title or company...">
+             </div>
+             <select class="form-control" style="flex:1; padding-left:1rem;"><option>All Status</option></select>
+             <select class="form-control" style="flex:1; padding-left:1rem;"><option>All Time</option></select>
+             <button class="btn-primary" style="width:auto; padding:0.8rem 1.5rem; background:transparent; border:1px solid var(--border-color); color:var(--text-dark);"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; color:var(--text-muted); font-size:0.9rem; font-weight:500; padding: 0 1.5rem 1rem;">
+             <div style="flex:1;">Job Details</div>
+             <div style="width:120px; text-align:center;">Application Status</div>
+             <div style="width:100px; text-align:right;">Applied On</div>
+             <div style="width:120px; text-align:center;">Actions</div>
+          </div>
+
+          <div id="applicationsList">
+             <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- Sidebar Filters -->
+        <div class="find-jobs-sidebar">
+           <div class="filters-card">
+              <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:1rem;">Application Tips</h3>
+              <div style="display:flex; gap:1rem; margin-bottom:1.5rem;">
+                 <div style="color:var(--primary-color); font-size:1.5rem;"><i class="fa-regular fa-clipboard"></i></div>
+                 <div>
+                    <h5 style="color:var(--secondary-color); margin-bottom:0.3rem;">Update your resume regularly</h5>
+                    <p style="color:var(--text-muted); font-size:0.8rem;">Keep your profile updated to increase your chances.</p>
+                 </div>
+              </div>
+              <div style="display:flex; gap:1rem; margin-bottom:1.5rem;">
+                 <div style="color:var(--primary-color); font-size:1.5rem;"><i class="fa-regular fa-handshake"></i></div>
+                 <div>
+                    <h5 style="color:var(--secondary-color); margin-bottom:0.3rem;">Follow up professionally</h5>
+                    <p style="color:var(--text-muted); font-size:0.8rem;">If possible, follow up with the recruiter after a week.</p>
+                 </div>
+              </div>
+              <button class="btn-primary" style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color);">Browse More Jobs &rarr;</button>
+           </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="jobModal">
+     <div class="modal-content">
+        <i class="fa-solid fa-xmark modal-close"></i>
+        <h2 id="modalJobTitle" style="color:var(--secondary-color); margin-bottom:0.5rem;">Job Title</h2>
+        <h4 id="modalCompanyName" style="color:var(--text-muted); margin-bottom:1rem;">Company Name</h4>
+        <div style="display:flex; gap:1.5rem; margin-bottom: 2rem; border-bottom:1px solid var(--border-color); padding-bottom:1rem;">
+           <div><i class="fa-solid fa-location-dot" style="color:var(--primary-color);"></i> <span id="modalJobLocation">Location</span></div>
+           <div><i class="fa-solid fa-money-bill" style="color:var(--primary-color);"></i> <span id="modalJobSalary">Salary</span></div>
+           <div><i class="fa-solid fa-briefcase" style="color:var(--primary-color);"></i> <span id="modalJobExp">Exp</span></div>
+        </div>
+        <div class="status-tracker">
+           <div class="tracker-step active"><div class="tracker-dot"><i class="fa-solid fa-check"></i></div>Applied</div>
+           <div class="tracker-step"><div class="tracker-dot"></div>Under Review</div>
+           <div class="tracker-step"><div class="tracker-dot"></div>Shortlisted</div>
+           <div class="tracker-step"><div class="tracker-dot"></div>Interview</div>
+           <div class="tracker-step"><div class="tracker-dot"></div>Selected</div>
+        </div>
+     </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
