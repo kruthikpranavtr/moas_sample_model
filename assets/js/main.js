@@ -251,7 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function createJobCardHTML(job) {
     return `
       <div class="job-card">
-        <div style="width: 50px; height: 50px; background: #f0f5fa; border-radius: 8px; display:flex; align-items:center; justify-content:center; font-size:1.5rem; color:var(--primary-color); font-weight:bold;">
+        <div style="width: 50px; height: 50px; background: #f4f0fa; border-radius: 8px; display:flex; align-items:center; justify-content:center; font-size:1.5rem; color:var(--primary-color); font-weight:bold;">
           ${job.company.charAt(0)}
         </div>
         <div class="job-card-main">
@@ -294,7 +294,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if(recJobs) {
        recJobs.innerHTML = jobs.slice(0, 3).map(job => `
         <div class="job-list-item">
-          <div style="width: 40px; height: 40px; background: #f0f5fa; border-radius: 8px; display:flex; align-items:center; justify-content:center; color:var(--primary-color); font-weight:bold;">${job.company.charAt(0)}</div>
+          <div style="width: 40px; height: 40px; background: #f4f0fa; border-radius: 8px; display:flex; align-items:center; justify-content:center; color:var(--primary-color); font-weight:bold;">${job.company.charAt(0)}</div>
           <div class="job-details">
             <h4 class="job-title">${job.title}</h4>
             <div class="company-name">${job.company}</div>
@@ -340,7 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
              let statusClass = app.status.toLowerCase().replace(' ', '-');
              return `
                <div class="job-card" style="align-items:center;">
-                  <div style="width: 45px; height: 45px; background: #f0f5fa; border-radius: 8px; display:flex; align-items:center; justify-content:center; font-size:1.2rem; color:var(--primary-color); font-weight:bold;">${job.company.charAt(0)}</div>
+                  <div style="width: 45px; height: 45px; background: #f4f0fa; border-radius: 8px; display:flex; align-items:center; justify-content:center; font-size:1.2rem; color:var(--primary-color); font-weight:bold;">${job.company.charAt(0)}</div>
                   <div class="job-card-main">
                      <h3 class="job-title" style="margin-bottom:0;">${job.title}</h3>
                      <p class="company-name" style="margin:0;">${job.company} • ${job.location}</p>
@@ -367,7 +367,7 @@ document.addEventListener('DOMContentLoaded', () => {
      if (alertsList) {
         alertsList.innerHTML = alerts.map(alert => `
            <div class="job-list-item" style="padding: 1.5rem; border:1px solid var(--border-color); border-radius:12px; margin-bottom:1rem; align-items:center;">
-              <div style="width: 45px; height: 45px; background: #eef2ff; border-radius: 50%; display:flex; align-items:center; justify-content:center; color:#4f46e5; font-size:1.2rem;">
+              <div style="width: 45px; height: 45px; background: #f4eeff; border-radius: 50%; display:flex; align-items:center; justify-content:center; color:#8046e5; font-size:1.2rem;">
                  <i class="fa-solid fa-code"></i>
               </div>
               <div class="job-details">
@@ -414,7 +414,7 @@ document.addEventListener('DOMContentLoaded', () => {
         resumesList.innerHTML = resumes.map(r => `
           <div style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid var(--border-color); border-radius:8px; margin-bottom:1rem;">
              <div style="display:flex; gap:1rem; align-items:center;">
-                <div style="background:#eef2ff; color:#4f46e5; padding:0.5rem; border-radius:8px;"><i class="fa-solid fa-file-word"></i></div>
+                <div style="background:#f4eeff; color:#8046e5; padding:0.5rem; border-radius:8px;"><i class="fa-solid fa-file-word"></i></div>
                 <div>
                    <h4 style="color:var(--secondary-color); font-size:0.95rem;">${r.name} ${r.isPrimary ? '<span class="job-badge" style="background:#e6f4ea; color:var(--success); margin-left:0.5rem;">Primary</span>' : ''}</h4>
                    <p style="color:var(--text-muted); font-size:0.8rem; margin:0;">Last updated: ${r.date} • ${r.size}</p>
