@@ -67,7 +67,7 @@
 
       <div class="auth-card-header">
         <h2 style="font-size: 1.6rem; color: var(--secondary-color);">Verify Your Phone Number</h2>
-        <p>Enter the 6-digit OTP sent to your registered mobile number</p>
+        <p>This demo does not send an SMS. Your code is <strong id="demoOtp"></strong></p>
       </div>
 
       <div class="phone-display">
@@ -80,22 +80,20 @@
 
       <form id="otpForm">
         <div class="otp-container">
-          <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" required>
-          <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" required>
-          <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" required>
-          <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" required>
-          <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" required>
-          <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" required>
+          <input type="text" class="otp-input" inputmode="numeric" aria-label="Digit" maxlength="1" pattern="[0-9]" required>
+          <input type="text" class="otp-input" inputmode="numeric" aria-label="Digit" maxlength="1" pattern="[0-9]" required>
+          <input type="text" class="otp-input" inputmode="numeric" aria-label="Digit" maxlength="1" pattern="[0-9]" required>
+          <input type="text" class="otp-input" inputmode="numeric" aria-label="Digit" maxlength="1" pattern="[0-9]" required>
+          <input type="text" class="otp-input" inputmode="numeric" aria-label="Digit" maxlength="1" pattern="[0-9]" required>
+          <input type="text" class="otp-input" inputmode="numeric" aria-label="Digit" maxlength="1" pattern="[0-9]" required>
         </div>
 
         <div class="resend-otp">
-          <i class="fa-regular fa-clock"></i> Resend OTP in <span id="timer">00:45</span>
-          <br><br>
-          <a class="resend-link" id="resendBtn" style="display:none;">Resend OTP</a>
+          <button type="button" class="link-btn" id="resendBtn">Get a new code</button>
         </div>
 
         <button type="submit" class="btn-primary" style="margin-bottom: 1.5rem;">
-          <i class="fa-solid fa-shield-check"></i> Verify & Create Account
+          <i class="fa-solid fa-shield-halved"></i> Verify & Create Account
         </button>
         
         <div class="divider">OR</div>
@@ -107,7 +105,7 @@
 
       <div class="secure-note">
         <i class="fa-solid fa-lock" style="font-size: 1.2rem; color: var(--primary-color);"></i>
-        <span>Your information is safe with us<br>and will not be shared with anyone.</span>
+        <span>Your details stay in this browser<br>and are not sent anywhere.</span>
       </div>
     </div>
   </div>

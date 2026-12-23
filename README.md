@@ -1,7 +1,22 @@
 # MOAS (prototype)
 
-Early static prototype of MOAS, a job recommendation and recruitment platform: login, job search, job posting, resume, applications and messages pages, built with HTML, CSS and JavaScript.
+Early prototype of MOAS, a job recommendation and recruitment platform, built with plain HTML, CSS and JavaScript.
 
-Open `index.html` in a browser to view it.
+Live demo: https://kruthikpranavtr.github.io/moas_sample_model/
 
-The newer version is in [MOAS_NEW](https://github.com/kruthikpranavtr/MOAS_NEW).
+## What works
+
+- Register with a demo code, log in, edit your profile
+- Search, filter, sort and save jobs; post a job; apply and withdraw
+- Job alerts with match counts, company list with follow, messages, resume storage and download
+- Phone and desktop layouts
+
+## Good to know
+
+- There is no server. All data stays in the visitor's browser (localStorage, and IndexedDB for resume files).
+- Login is only a demo: any password works, and passwords are not stored.
+- Jobs, companies' ratings and messages are sample data, not real openings.
+
+Open `index.html` through any static server to run it locally, for example `python3 -m http.server`.
+
+The newer version, with a backend, is in [MOAS_NEW](https://github.com/kruthikpranavtr/MOAS_NEW).

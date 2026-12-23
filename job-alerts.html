@@ -20,7 +20,7 @@
         <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
         <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
         <li><a href="job-alerts.html" class="active"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
-        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge side" data-badge="messages"></span></a></li>
         <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
         <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
         <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
@@ -34,97 +34,37 @@
   <!-- Main Content -->
   <div class="main-wrapper">
     <header class="topbar">
-      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="text" placeholder="Search jobs, companies..."></div>
+      <button class="icon-btn only-phone" id="menuBtn" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="search" id="topSearch" placeholder="Search jobs, companies..." aria-label="Search jobs"></div>
       <div class="topbar-right">
-        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
-        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
-        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
-          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
-          Hi, <span class="userNameDisplay">User</span>
-        </div>
+        <a class="icon-btn" href="job-alerts.html" aria-label="Job alerts"><i class="fa-regular fa-bell"></i><span class="badge" data-badge="alerts"></span></a>
+        <a class="icon-btn" href="messages.html" aria-label="Messages"><i class="fa-regular fa-envelope"></i><span class="badge" data-badge="messages"></span></a>
+        <a class="user-chip" href="profile.html"><span class="avatar userInitial">U</span><span class="userNameDisplay">User</span></a>
       </div>
     </header>
+    <p class="demo-bar">Demo with sample data. These are not real job openings and nothing is sent to any company.</p>
 
     <main class="dashboard-content">
-      <div class="welcome-header" style="display:flex; justify-content:space-between; align-items:center;">
-         <div style="display:flex; gap:1rem; align-items:center;">
-            <div style="width:50px; height:50px; background:#e6f4ea; color:var(--success); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.5rem;">
-               <i class="fa-regular fa-bell"></i>
-            </div>
-            <div>
-               <h1 style="margin-bottom:0;">Job Alerts</h1>
-               <p style="color:var(--text-muted); margin-top:0.3rem;">Stay updated with the latest job opportunities matching your preferences.</p>
-            </div>
-         </div>
-         <button class="btn-primary" style="width:auto;" id="createAlertBtn"><i class="fa-solid fa-plus"></i> Create New Alert</button>
+      <div class="welcome-header page-head">
+        <div><h1>Job Alerts</h1><p class="muted">Save a search and see how many jobs match it.</p></div><button class="btn-primary auto" id="createAlertBtn"><i class="fa-solid fa-plus"></i> New alert</button>
       </div>
-
-      <div class="stats-grid" style="grid-template-columns: repeat(4, 1fr);">
-         <div class="stat-card" style="padding: 1.5rem;">
-           <div class="stat-icon applications" style="background:#e6f4ea; color:var(--success);"><i class="fa-regular fa-bell"></i></div>
-           <div class="stat-details">
-             <h3>3</h3>
-             <p>Active Alerts</p>
-           </div>
-         </div>
-         <div class="stat-card" style="padding: 1.5rem;">
-           <div class="stat-icon applications" style="background:#f4eeff; color:#8046e5;"><i class="fa-regular fa-envelope"></i></div>
-           <div class="stat-details">
-             <h3>28</h3>
-             <p>New Jobs</p>
-           </div>
-         </div>
-         <div class="stat-card" style="padding: 1.5rem;">
-           <div class="stat-icon applications" style="background:#f2f7fd; color:#2772db;"><i class="fa-regular fa-eye"></i></div>
-           <div class="stat-details">
-             <h3>156</h3>
-             <p>Total Jobs</p>
-           </div>
-         </div>
-         <div class="stat-card" style="padding: 1.5rem;">
-           <div class="stat-icon applications" style="background:#ffebf5; color:#d90670;"><i class="fa-regular fa-circle-check"></i></div>
-           <div class="stat-details">
-             <h3>0</h3>
-             <p>Paused Alerts</p>
-           </div>
-         </div>
-      </div>
-
-      <div class="find-jobs-layout">
-        <div class="find-jobs-main">
-          <div class="tabs-header">
-             <button class="tab-btn active">Active Alerts (3)</button>
-             <button class="tab-btn">Paused Alerts (0)</button>
-             <button class="tab-btn">Expired Alerts (0)</button>
-          </div>
-          <div id="alertStatus" class="alert"></div>
-          <div id="alertsList">
-             <!-- Populated via JS -->
-          </div>
-        </div>
-
-        <div class="find-jobs-sidebar">
-           <div class="filters-card">
-              <h3 style="color:var(--secondary-color); font-size:1.1rem; margin-bottom:1rem;"><i class="fa-regular fa-lightbulb" style="color:#d90670;"></i> Alert Tips</h3>
-              <div style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                 <div style="color:var(--primary-color); font-size:1.2rem;"><i class="fa-regular fa-envelope"></i></div>
-                 <div>
-                    <h5 style="color:var(--secondary-color); margin-bottom:0.3rem;">Never miss an opportunity</h5>
-                    <p style="color:var(--text-muted); font-size:0.8rem;">Get email notifications for new jobs matching your preferences.</p>
-                 </div>
-              </div>
-              <div style="display:flex; gap:1rem; margin-bottom:1.5rem;">
-                 <div style="color:var(--primary-color); font-size:1.2rem;"><i class="fa-solid fa-sliders"></i></div>
-                 <div>
-                    <h5 style="color:var(--secondary-color); margin-bottom:0.3rem;">Be specific</h5>
-                    <p style="color:var(--text-muted); font-size:0.8rem;">Create focused alerts to get more relevant job recommendations.</p>
-                 </div>
-              </div>
-           </div>
-        </div>
-      </div>
+      <div class="stats-grid"><div class="stat-card"><div class="stat-icon applications"><i class="fa-regular fa-bell"></i></div><div class="stat-details"><h3 data-stat="active">0</h3><p>Active alerts</p></div></div><div class="stat-card"><div class="stat-icon saved"><i class="fa-solid fa-magnifying-glass"></i></div><div class="stat-details"><h3 data-stat="matches">0</h3><p>Matching jobs</p></div></div><div class="stat-card"><div class="stat-icon views"><i class="fa-solid fa-briefcase"></i></div><div class="stat-details"><h3 data-stat="total">0</h3><p>Total jobs</p></div></div><div class="stat-card"><div class="stat-icon alerts"><i class="fa-regular fa-circle-pause"></i></div><div class="stat-details"><h3 data-stat="paused">0</h3><p>Paused alerts</p></div></div></div>
+      <div class="tabs-header" id="alertTabs"></div>
+      <div id="alertStatus" class="alert" role="status"></div>
+      <div id="alertsList"></div>
     </main>
   </div>
+
+  <div class="modal-overlay" id="alertModal"><div class="modal-content" role="dialog" aria-modal="true">
+    <button class="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h2>New job alert</h2>
+    <form id="alertForm">
+      <div class="form-group"><label for="alKeyword">Job title or skill</label><input id="alKeyword" class="form-control plain" required></div>
+      <div class="form-group"><label for="alLocation">Location (optional)</label><input id="alLocation" class="form-control plain"></div>
+      <div class="form-group"><label for="alType">Job type</label><select id="alType" class="form-control plain"><option value="">Any</option><option>Full Time</option><option>Part Time</option><option>Contract</option><option>Internship</option></select></div>
+      <button class="btn-primary" type="submit">Create alert</button>
+    </form>
+  </div></div>
 
   <script src="assets/js/main.js"></script>
 </body>

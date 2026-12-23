@@ -20,7 +20,7 @@
         <li><a href="find-jobs.html"><i class="fa-solid fa-magnifying-glass"></i> Find Jobs</a></li>
         <li><a href="my-applications.html"><i class="fa-solid fa-file-lines"></i> My Applications</a></li>
         <li><a href="job-alerts.html"><i class="fa-regular fa-bell"></i> Job Alerts</a></li>
-        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge" style="position:static; margin-left:auto;">2</span></a></li>
+        <li><a href="messages.html"><i class="fa-regular fa-envelope"></i> Messages <span class="badge side" data-badge="messages"></span></a></li>
         <li><a href="post-job.html"><i class="fa-solid fa-briefcase"></i> Post a Job</a></li>
         <li><a href="companies.html"><i class="fa-regular fa-building"></i> Companies</a></li>
         <li><a href="profile.html"><i class="fa-regular fa-user"></i> Profile</a></li>
@@ -35,143 +35,32 @@
   <div class="main-wrapper">
     <!-- Topbar -->
     <header class="topbar">
-      <div class="topbar-search">
-        <i class="fa-solid fa-search"></i>
-        <input type="text" placeholder="Search jobs, companies...">
-      </div>
+      <button class="icon-btn only-phone" id="menuBtn" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="topbar-search"><i class="fa-solid fa-search"></i><input type="search" id="topSearch" placeholder="Search jobs, companies..." aria-label="Search jobs"></div>
       <div class="topbar-right">
-        <button class="icon-btn"><i class="fa-regular fa-bell"></i><span class="badge">4</span></button>
-        <button class="icon-btn"><i class="fa-regular fa-envelope"></i><span class="badge">2</span></button>
-        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:500;">
-          <img src="https://ui-avatars.com/api/?name=User&background=0c6a6f&color=fff" style="width:35px; border-radius:50%;" alt="Profile">
-          Hi, <span class="userNameDisplay">User</span>
-        </div>
+        <a class="icon-btn" href="job-alerts.html" aria-label="Job alerts"><i class="fa-regular fa-bell"></i><span class="badge" data-badge="alerts"></span></a>
+        <a class="icon-btn" href="messages.html" aria-label="Messages"><i class="fa-regular fa-envelope"></i><span class="badge" data-badge="messages"></span></a>
+        <a class="user-chip" href="profile.html"><span class="avatar userInitial">U</span><span class="userNameDisplay">User</span></a>
       </div>
     </header>
+    <p class="demo-bar">Demo with sample data. These are not real job openings and nothing is sent to any company.</p>
 
     <!-- Dashboard Content -->
     <main class="dashboard-content">
-      <div class="welcome-header">
-        <h1>Companies</h1>
-        <p style="color:var(--text-muted); margin-top:0.5rem;">Explore top companies and discover great places to build your career.</p>
+      <div class="welcome-header page-head">
+        <div><h1>Companies</h1><p class="muted">See who has jobs in this demo and follow the ones you like.</p></div>
       </div>
-
-      <!-- Search Section -->
-      <div class="card" style="padding: 1rem;">
-        <form style="display: flex; gap: 1rem; align-items: center;">
-          <div class="form-group" style="margin-bottom:0; flex:2;">
-             <div class="input-icon-wrapper">
-               <i class="fa-solid fa-search"></i>
-               <input type="text" class="form-control" placeholder="Search company name, industry or keyword...">
-             </div>
-          </div>
-          <div class="form-group" style="margin-bottom:0; flex:1;">
-             <select class="form-control" style="padding-left:1rem;">
-               <option>All Industries</option>
-               <option>IT Services</option>
-               <option>E-commerce</option>
-             </select>
-          </div>
-          <div class="form-group" style="margin-bottom:0; flex:1;">
-             <div class="input-icon-wrapper">
-               <i class="fa-solid fa-location-dot"></i>
-               <input type="text" class="form-control" placeholder="All Locations">
-             </div>
-          </div>
-          <button type="button" class="btn-primary" style="width: auto; padding: 0.8rem 1.5rem; background:transparent; border:1px solid var(--border-color); color:var(--text-dark);"><i class="fa-solid fa-filter"></i> More Filters</button>
-        </form>
-      </div>
-
-      <div class="stats-grid" style="grid-template-columns: repeat(4, 1fr);">
-         <div class="stat-card" style="padding: 1rem;">
-           <div class="stat-icon applications"><i class="fa-regular fa-building"></i></div>
-           <div class="stat-details">
-             <h3 style="font-size:1.2rem;">12,650+</h3>
-             <p>Total Companies</p>
-           </div>
-         </div>
-         <div class="stat-card" style="padding: 1rem;">
-           <div class="stat-icon applications"><i class="fa-solid fa-briefcase"></i></div>
-           <div class="stat-details">
-             <h3 style="font-size:1.2rem;">8,920+</h3>
-             <p>Active Companies</p>
-           </div>
-         </div>
-         <div class="stat-card" style="padding: 1rem;">
-           <div class="stat-icon applications" style="background:#ffebf5; color:#d90670;"><i class="fa-regular fa-user"></i></div>
-           <div class="stat-details">
-             <h3 style="font-size:1.2rem;">2.3M+</h3>
-             <p>Jobs Available</p>
-           </div>
-         </div>
-         <div class="stat-card" style="padding: 1rem;">
-           <div class="stat-icon applications" style="background:#f4eeff; color:#8046e5;"><i class="fa-solid fa-arrow-trend-up"></i></div>
-           <div class="stat-details">
-             <h3 style="font-size:1.2rem;">Top</h3>
-             <p>Rated Companies</p>
-           </div>
-         </div>
-      </div>
-
-      <div class="find-jobs-layout">
-        <!-- Main Company List -->
-        <div class="find-jobs-main">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; border-bottom:1px solid var(--border-color); padding-bottom:1rem;">
-            <div style="display:flex; gap:2rem;">
-               <span style="color:var(--primary-color); font-weight:600; border-bottom:2px solid var(--primary-color); padding-bottom:1rem; margin-bottom:-1rem;">All Companies</span>
-               <span style="color:var(--text-muted); font-weight:500; cursor:pointer;">Top Rated Companies</span>
-            </div>
-            <div>
-               <span style="color:var(--text-muted); font-size:0.9rem;">Sort by:</span>
-               <select style="padding:0.3rem; border-radius:5px; border:1px solid var(--border-color); outline:none;">
-                 <option>Most Popular</option>
-                 <option>Highest Rated</option>
-               </select>
-            </div>
-          </div>
-
-          <div id="companiesList">
-             <!-- Populated via JS -->
-          </div>
-        </div>
-
-        <!-- Sidebar -->
-        <div class="find-jobs-sidebar">
-           <div class="filters-card">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 1.5rem;">
-                 <h3 style="color:var(--secondary-color); font-size:1.1rem;">Recommended Companies</h3>
-                 <a href="#" style="color:var(--primary-color); font-size:0.9rem; text-decoration:none;">View all</a>
-              </div>
-              
-              <div style="display:flex; flex-direction:column; gap:1rem;">
-                 <!-- Sidebar item -->
-                 <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:1rem;">
-                    <div style="display:flex; gap:0.8rem; align-items:center;">
-                       <div style="width:35px; height:35px; background:#fce8e6; color:var(--error); border-radius:8px; display:flex; align-items:center; justify-content:center; font-weight:bold;">A</div>
-                       <div>
-                         <div style="color:var(--secondary-color); font-weight:600; font-size:0.95rem;">Adobe</div>
-                         <div style="color:var(--text-muted); font-size:0.75rem;">Software & Services</div>
-                       </div>
-                    </div>
-                    <button style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color); padding:0.2rem 0.8rem; border-radius:15px; font-size:0.8rem; cursor:pointer;">Follow</button>
-                 </div>
-                 <!-- Sidebar item -->
-                 <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color); padding-bottom:1rem;">
-                    <div style="display:flex; gap:0.8rem; align-items:center;">
-                       <div style="width:35px; height:35px; background:#f4eeff; color:#8046e5; border-radius:8px; display:flex; align-items:center; justify-content:center; font-weight:bold;">P</div>
-                       <div>
-                         <div style="color:var(--secondary-color); font-weight:600; font-size:0.95rem;">PayPal</div>
-                         <div style="color:var(--text-muted); font-size:0.75rem;">Financial Services</div>
-                       </div>
-                    </div>
-                    <button style="background:transparent; border:1px solid var(--primary-color); color:var(--primary-color); padding:0.2rem 0.8rem; border-radius:15px; font-size:0.8rem; cursor:pointer;">Follow</button>
-                 </div>
-              </div>
-           </div>
-        </div>
-      </div>
+      <form id="companyForm" class="card search-row">
+        <div class="input-icon-wrapper grow"><i class="fa-solid fa-search"></i><input type="search" id="cText" class="form-control" placeholder="Company or industry" aria-label="Company or industry"></div>
+        <select id="cIndustry" class="form-control plain" aria-label="Industry"></select>
+        <div class="input-icon-wrapper"><i class="fa-solid fa-location-dot"></i><input type="text" id="cLocation" class="form-control" placeholder="Location" aria-label="Location"></div>
+        <select id="cSort" class="form-control plain" aria-label="Sort by"><option value="jobs">Most jobs</option><option value="rating">Highest rated</option></select>
+      </form>
+      <div class="stats-grid"><div class="stat-card"><div class="stat-icon applications"><i class="fa-regular fa-building"></i></div><div class="stat-details"><h3 data-stat="companies">0</h3><p>Companies</p></div></div><div class="stat-card"><div class="stat-icon views"><i class="fa-solid fa-user-plus"></i></div><div class="stat-details"><h3 data-stat="hiring">0</h3><p>Hiring now</p></div></div><div class="stat-card"><div class="stat-icon alerts"><i class="fa-solid fa-briefcase"></i></div><div class="stat-details"><h3 data-stat="jobs">0</h3><p>Jobs</p></div></div><div class="stat-card"><div class="stat-icon saved"><i class="fa-regular fa-bookmark"></i></div><div class="stat-details"><h3 data-stat="following">0</h3><p>Following</p></div></div></div>
+      <div id="companiesList"></div>
     </main>
   </div>
+
 
   <script src="assets/js/main.js"></script>
 </body>
